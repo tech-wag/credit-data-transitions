@@ -1,0 +1,4 @@
+data/*.csv
+results/*.json
+src/*.so
+__pycache__/
