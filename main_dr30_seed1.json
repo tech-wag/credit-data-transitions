@@ -1,0 +1,792 @@
+{
+ "seed": 1,
+ "tag": "main",
+ "deny_rate": 0.3,
+ "n_prosper_test": 16526,
+ "S0_native": {
+  "auc": 0.7124242100946022,
+  "brier": 0.18812287519895243,
+  "ece": 0.021938822286854273,
+  "citl": 0.0012562773097691826,
+  "slope": 0.9517724834946963,
+  "cutoff": {
+   "deny_rate": 0.6356045019968535,
+   "approved_bad_rate": 0.14662902690136168,
+   "denied_bad_rate": 0.40175171363290174
+  }
+ },
+ "A_pre": {
+  "auc": 0.6800614895172664,
+  "brier": 0.14702193588035276,
+  "ece": 0.009190582230930977,
+  "citl": 0.001132194409848436,
+  "slope": 0.9444059860747667
+ },
+ "S0_concepts_shap": {
+  "Delinquency": 0.39673255344897135,
+  "Credit score": 0.7210568777732956,
+  "Recently opened accounts": 0.26058894715611136,
+  "Number of accounts": 0.5219846712384025,
+  "Amount requested": 0.2974989915288423,
+  "Income": 0.5578862444534086,
+  "Loan term": 0.08793868495361033,
+  "Length of credit history": 0.20411456232351755,
+  "Recent inquiries": 0.5147236789027834,
+  "Revolving utilization": 0.17849939491730538,
+  "Housing status": 0.11678096006454215,
+  "Revolving balances": 0.05949979830576845,
+  "Public records": 0.06615570794675273,
+  "Debt-to-income": 0.012101653892698669,
+  "Loan purpose": 0.004437273093989512
+ },
+ "cutoff_A": 0.23099371874949884,
+ "S0_refit": {
+  "prosper": {
+   "auc": 0.7124242100946022,
+   "brier": 0.18812287519895243,
+   "ece": 0.021938822286854273,
+   "citl": 0.0012562773097691826,
+   "slope": 0.9517724834946963
+  },
+  "decision_agreement_prosper": 1.0,
+  "shap_prosper_vs_native": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 4958
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 4958
+  }
+ },
+ "S0_subsample": {
+  "prosper": {
+   "auc": 0.7125179629321695,
+   "brier": 0.18805257872438033,
+   "ece": 0.020891105943445665,
+   "citl": 0.002127221043998262,
+   "slope": 0.9554514332759954
+  },
+  "decision_agreement_prosper": 0.9887051230334812,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.9705698354413165,
+   "top1_same": 0.9771521827825378,
+   "n": 4902
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.9658812729498164,
+   "top1_same": 0.9871481028151775,
+   "n": 4902
+  }
+ },
+ "S0_acquirer_schema": {
+  "prosper": {
+   "auc": 0.7051606725494043,
+   "brier": 0.19005897230377125,
+   "ece": 0.019891848223954872,
+   "citl": 0.0014556583234780485,
+   "slope": 0.9576167915093468
+  },
+  "decision_agreement_prosper": 0.8699072206534894,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.5922233999094653,
+   "top1_same": 0.8045444006492001,
+   "n": 4313
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.6702466518719706,
+   "top1_same": 0.8031532575933226,
+   "n": 4313
+  }
+ },
+ "method_agreement_S0": {
+  "shap_vs_median": {
+   "jaccard": 0.7707418505925968,
+   "top1_same": 0.9386849536103268,
+   "n": 4958
+  }
+ },
+ "S1_port_median": {
+  "prosper": {
+   "auc": 0.6709899505364146,
+   "brier": 0.20578651288534466,
+   "ece": 0.08216991793222424,
+   "citl": -0.023673030562198438,
+   "slope": 0.37589810285483666,
+   "cutoff": {
+    "deny_rate": 0.4779135907055549,
+    "approved_bad_rate": 0.21522948539638387,
+    "denied_bad_rate": 0.4109901240820461
+   }
+  },
+  "lc": {
+   "auc": 0.6800614895172664,
+   "brier": 0.14702193588035276,
+   "ece": 0.009190582230930977,
+   "citl": 0.001132194409848436,
+   "slope": 0.9444059860747667
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7105687777329568,
+  "decision_agreement_lc": 1.0,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.4566373356041252,
+   "top1_same": 0.6724382628441669,
+   "n": 3523
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.018152480839048003,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9491730536506656,
+   "notice_phantom_any": 0.01593384429205325,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.9207341670028237,
+   "Recent inquiries": 0.6813231141589351,
+   "Delinquency": 0.3313836224283985,
+   "Revolving balances": 0.04356595401371521,
+   "Income": 0.4519967728922953,
+   "Housing status": 0.5720048406615571,
+   "Debt-to-income": 0.4745865268253328,
+   "Number of accounts": 0.39411052843888666,
+   "Amount requested": 0.01855586930213796,
+   "Loan term": 0.0899556272690601,
+   "Length of credit history": 0.0004033884630899556,
+   "Public records": 0.021379588543767647
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.43854196234270026,
+   "top1_same": 0.6548396253193302,
+   "n": 3523
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9386849536103268,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  }
+ },
+ "S2_merged_median": {
+  "prosper": {
+   "auc": 0.67939555718598,
+   "brier": 0.1977361142642186,
+   "ece": 0.048080791701620856,
+   "citl": -0.03187917999606643,
+   "slope": 0.7036132132297942,
+   "cutoff": {
+    "deny_rate": 0.5028440033885998,
+    "approved_bad_rate": 0.20289678675754624,
+    "denied_bad_rate": 0.4134777376654633
+   }
+  },
+  "lc": {
+   "auc": 0.6732338828671347,
+   "brier": 0.14791387281684115,
+   "ece": 0.011774097660721274,
+   "citl": 0.01074594103111376,
+   "slope": 1.0527350632079526
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7498991528842275,
+  "decision_agreement_lc": 0.8903333333333333,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.49481800251031016,
+   "top1_same": 0.6449704142011834,
+   "n": 3718
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.209156918112142,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.6968535699878984,
+   "notice_phantom_any": 0.15308592174263816,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.8807987091569182,
+   "Recent inquiries": 0.7077450584913272,
+   "Delinquency": 0.3061718434852763,
+   "Income": 0.9364663170633319,
+   "Housing status": 0.3795885437676482,
+   "Number of accounts": 0.22609923356192013,
+   "Loan term": 0.11536910044372731,
+   "Debt-to-income": 0.08047599838644615,
+   "Public records": 0.3138362242839855,
+   "Amount requested": 0.02944735780556676,
+   "Length of credit history": 0.009479628882613958,
+   "Revolving utilization": 0.0038321903993545786,
+   "Loan purpose": 0.005445744251714401,
+   "Revolving balances": 0.005042355788624445,
+   "Length of employment": 0.0002016942315449778
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.658091315897381,
+   "top1_same": 0.8629726694122052,
+   "n": 2671
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.478475370783063,
+   "top1_same": 0.6038192576654116,
+   "n": 3718
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.6068979427188382,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.7095380720614715,
+   "top1_same": 0.8614751029576937,
+   "n": 2671
+  }
+ },
+ "S3_mitigated_median": {
+  "prosper": {
+   "auc": 0.6800989350621185,
+   "brier": 0.1943905402727325,
+   "ece": 0.010594359711025195,
+   "citl": 0.0008685552028919741,
+   "slope": 0.9244778897194919,
+   "cutoff": {
+    "deny_rate": 0.6982935979668401,
+    "approved_bad_rate": 0.16145206578419574,
+    "denied_bad_rate": 0.37244367417677643
+   }
+  },
+  "lc": {
+   "auc": 0.67131168399976,
+   "brier": 0.14781727882177678,
+   "ece": 0.011764748356130351,
+   "citl": 0.0014793774630074419,
+   "slope": 0.9282455602618839
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7501008471157725,
+  "decision_agreement_lc": 0.8806666666666667,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.5290336624028475,
+   "top1_same": 0.6641570314600699,
+   "n": 3719
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.8063735377168213,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.882210568777733,
+   "Recent inquiries": 0.6867688584106495,
+   "Income": 0.8900766438079871,
+   "Delinquency": 0.1952400161355385,
+   "Loan term": 0.13432835820895522,
+   "Housing status": 0.3602258975393304,
+   "Amount requested": 0.05949979830576845,
+   "Number of accounts": 0.3483259378781767,
+   "Length of credit history": 0.033481242436466316,
+   "Public records": 0.2880193626462283,
+   "Debt-to-income": 0.08208955223880597,
+   "Revolving utilization": 0.03227107704719645,
+   "Revolving balances": 0.005445744251714401,
+   "Length of employment": 0.0016135538523598225,
+   "Loan purpose": 0.0004033884630899556
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.6736310875599293,
+   "top1_same": 0.8747161241483724,
+   "n": 2642
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.4860356726718651,
+   "top1_same": 0.6324280720623824,
+   "n": 3719
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.5671641791044776,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.7113027648606755,
+   "top1_same": 0.8580620741862226,
+   "n": 2642
+  },
+  "shap_prosper_flags_unsuppressed": {
+   "phantom_any": 1.0,
+   "phantom_top1": 0.043162565550625254,
+   "redefined_any": 0.40338846308995563
+  }
+ },
+ "S1_port_zero": {
+  "prosper": {
+   "auc": 0.6709899505364146,
+   "brier": 0.20567583866773242,
+   "ece": 0.08038310658665651,
+   "citl": -0.013958811492697953,
+   "slope": 0.3763185846796466,
+   "cutoff": {
+    "deny_rate": 0.5001210214207915,
+    "approved_bad_rate": 0.21208086188112818,
+    "denied_bad_rate": 0.4054446460980036
+   }
+  },
+  "lc": {
+   "auc": 0.6800614895172664,
+   "brier": 0.14702193588035276,
+   "ece": 0.009190582230930977,
+   "citl": 0.001132194409848436,
+   "slope": 0.9444059860747667
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7105687777329568,
+  "decision_agreement_lc": 1.0,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.4657502399199815,
+   "top1_same": 0.6724382628441669,
+   "n": 3523
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.24969745865268253,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9045986284792255,
+   "notice_phantom_any": 0.2018959257765228,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.9098426784993949,
+   "Recent inquiries": 0.6754739814441307,
+   "Delinquency": 0.32129891085114964,
+   "Number of accounts": 0.5800726099233562,
+   "Income": 0.3354175070592981,
+   "Housing status": 0.5720048406615571,
+   "Debt-to-income": 0.4673255344897136,
+   "Amount requested": 0.01593384429205325,
+   "Loan term": 0.0899556272690601,
+   "Length of credit history": 0.0004033884630899556,
+   "Public records": 0.019160951996772892,
+   "Revolving balances": 0.013110125050423558
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.4392002216725463,
+   "top1_same": 0.6548396253193302,
+   "n": 3523
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.12323517547398144,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9201290843081887,
+   "notice_phantom_any": 0.09923356192012908,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  }
+ },
+ "S2_merged_zero": {
+  "prosper": {
+   "auc": 0.6803813258140298,
+   "brier": 0.19677662058603482,
+   "ece": 0.04178071904971769,
+   "citl": -0.02378419323260772,
+   "slope": 0.7267385660965847,
+   "cutoff": {
+    "deny_rate": 0.5320101657993465,
+    "approved_bad_rate": 0.1978277734678045,
+    "denied_bad_rate": 0.40639217470427663
+   }
+  },
+  "lc": {
+   "auc": 0.6720151894640826,
+   "brier": 0.1479893398515015,
+   "ece": 0.012568587216882879,
+   "citl": 0.008569099304388095,
+   "slope": 1.0311462570173657
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7525211778943123,
+  "decision_agreement_lc": 0.887,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.5700935533688146,
+   "top1_same": 0.6496917716429912,
+   "n": 3731
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.927188382412263,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.5125050423557886,
+   "notice_phantom_any": 0.8231141589350545,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.8799919322307382,
+   "Recent inquiries": 0.6754739814441307,
+   "Number of accounts": 0.9296087131908027,
+   "Delinquency": 0.20713997579669222,
+   "Loan term": 0.12162162162162163,
+   "Income": 0.8021379588543768,
+   "Housing status": 0.0982250907624042,
+   "Public records": 0.19221460266236384,
+   "Amount requested": 0.028842275110931827,
+   "Debt-to-income": 0.04739814441306978,
+   "Length of credit history": 0.007462686567164179,
+   "Revolving utilization": 0.0026220250100847118,
+   "Loan purpose": 0.005445744251714401,
+   "Revolving balances": 0.0014118596208148447,
+   "Length of employment": 0.0004033884630899556
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.6510513412429985,
+   "top1_same": 0.8635851183765502,
+   "n": 2661
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.4914168293959234,
+   "top1_same": 0.60707585097829,
+   "n": 3731
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.6532876159741832,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.6709955083123064,
+   "top1_same": 0.8556933483652762,
+   "n": 2661
+  }
+ },
+ "S3_mitigated_zero": {
+  "prosper": {
+   "auc": 0.6800551465684516,
+   "brier": 0.1943556420045973,
+   "ece": 0.010566970720666568,
+   "citl": 0.0008475780204888483,
+   "slope": 0.9260172257179946,
+   "cutoff": {
+    "deny_rate": 0.7005930049618783,
+    "approved_bad_rate": 0.16006467259498788,
+    "denied_bad_rate": 0.3723441008809812
+   }
+  },
+  "lc": {
+   "auc": 0.6713895405535405,
+   "brier": 0.147842709894582,
+   "ece": 0.010633787576544288,
+   "citl": 0.0015579590698711898,
+   "slope": 0.9265684306912059
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7498991528842275,
+  "decision_agreement_lc": 0.8816666666666667,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.5290862983170674,
+   "top1_same": 0.664873587950511,
+   "n": 3718
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.8057684550221864,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.882210568777733,
+   "Recent inquiries": 0.6863654699475595,
+   "Income": 0.8882613957240822,
+   "Delinquency": 0.19443323920935862,
+   "Loan term": 0.13372327551432028,
+   "Housing status": 0.36163775716014523,
+   "Amount requested": 0.05949979830576845,
+   "Number of accounts": 0.3511496571198064,
+   "Length of credit history": 0.033481242436466316,
+   "Public records": 0.2882210568777733,
+   "Debt-to-income": 0.08148446954417103,
+   "Revolving utilization": 0.03206938281565147,
+   "Revolving balances": 0.005445744251714401,
+   "Length of employment": 0.0016135538523598225,
+   "Loan purpose": 0.0004033884630899556
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.675059861373661,
+   "top1_same": 0.8729678638941399,
+   "n": 2645
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.4863585132815901,
+   "top1_same": 0.6328671328671329,
+   "n": 3718
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.5695845098830173,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.7118318480511296,
+   "top1_same": 0.8582230623818525,
+   "n": 2645
+  },
+  "shap_prosper_flags_unsuppressed": {
+   "phantom_any": 0.9953610326744655,
+   "phantom_top1": 0.007664380798709157,
+   "redefined_any": 0.18576038725292457
+  }
+ },
+ "S1_port_missing": {
+  "prosper": {
+   "auc": 0.6709899505364146,
+   "brier": 0.20578651288534466,
+   "ece": 0.08216991793222424,
+   "citl": -0.023673030562198438,
+   "slope": 0.37589810285483666,
+   "cutoff": {
+    "deny_rate": 0.4779135907055549,
+    "approved_bad_rate": 0.21522948539638387,
+    "denied_bad_rate": 0.4109901240820461
+   }
+  },
+  "lc": {
+   "auc": 0.6800614895172664,
+   "brier": 0.14702193588035276,
+   "ece": 0.009190582230930977,
+   "citl": 0.001132194409848436,
+   "slope": 0.9444059860747667
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7105687777329568,
+  "decision_agreement_lc": 1.0,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.4566373356041252,
+   "top1_same": 0.6724382628441669,
+   "n": 3523
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.018152480839048003,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9491730536506656,
+   "notice_phantom_any": 0.01593384429205325,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.9207341670028237,
+   "Recent inquiries": 0.6813231141589351,
+   "Delinquency": 0.3313836224283985,
+   "Revolving balances": 0.04356595401371521,
+   "Income": 0.4519967728922953,
+   "Housing status": 0.5720048406615571,
+   "Debt-to-income": 0.4745865268253328,
+   "Number of accounts": 0.39411052843888666,
+   "Amount requested": 0.01855586930213796,
+   "Loan term": 0.0899556272690601,
+   "Length of credit history": 0.0004033884630899556,
+   "Public records": 0.021379588543767647
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.43854196234270026,
+   "top1_same": 0.6548396253193302,
+   "n": 3523
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.9386849536103268,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 1.0,
+   "top1_same": 1.0,
+   "n": 3000
+  }
+ },
+ "S2_merged_missing": {
+  "prosper": {
+   "auc": 0.67939555718598,
+   "brier": 0.1977361142642186,
+   "ece": 0.048080791701620856,
+   "citl": -0.03187917999606643,
+   "slope": 0.7036132132297942,
+   "cutoff": {
+    "deny_rate": 0.5028440033885998,
+    "approved_bad_rate": 0.20289678675754624,
+    "denied_bad_rate": 0.4134777376654633
+   }
+  },
+  "lc": {
+   "auc": 0.6732338828671347,
+   "brier": 0.14791387281684115,
+   "ece": 0.011774097660721274,
+   "citl": 0.01074594103111376,
+   "slope": 1.0527350632079526
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7498991528842275,
+  "decision_agreement_lc": 0.8903333333333333,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.49481800251031016,
+   "top1_same": 0.6449704142011834,
+   "n": 3718
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.209156918112142,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.6968535699878984,
+   "notice_phantom_any": 0.15308592174263816,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.8807987091569182,
+   "Recent inquiries": 0.7077450584913272,
+   "Delinquency": 0.3061718434852763,
+   "Income": 0.9364663170633319,
+   "Housing status": 0.3795885437676482,
+   "Number of accounts": 0.22609923356192013,
+   "Loan term": 0.11536910044372731,
+   "Debt-to-income": 0.08047599838644615,
+   "Public records": 0.3138362242839855,
+   "Amount requested": 0.02944735780556676,
+   "Length of credit history": 0.009479628882613958,
+   "Revolving utilization": 0.0038321903993545786,
+   "Loan purpose": 0.005445744251714401,
+   "Revolving balances": 0.005042355788624445,
+   "Length of employment": 0.0002016942315449778
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.658091315897381,
+   "top1_same": 0.8629726694122052,
+   "n": 2671
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.478475370783063,
+   "top1_same": 0.6038192576654116,
+   "n": 3718
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.6068979427188382,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.7095380720614715,
+   "top1_same": 0.8614751029576937,
+   "n": 2671
+  }
+ },
+ "S3_mitigated_missing": {
+  "prosper": {
+   "auc": 0.6800989350621185,
+   "brier": 0.1943905402727325,
+   "ece": 0.010594359711025195,
+   "citl": 0.0008685552028919741,
+   "slope": 0.9244778897194919,
+   "cutoff": {
+    "deny_rate": 0.6982935979668401,
+    "approved_bad_rate": 0.16145206578419574,
+    "denied_bad_rate": 0.37244367417677643
+   }
+  },
+  "lc": {
+   "auc": 0.67131168399976,
+   "brier": 0.14781727882177678,
+   "ece": 0.011764748356130351,
+   "citl": 0.0014793774630074419,
+   "slope": 0.9282455602618839
+  },
+  "deny_share_check": 0.30001210214207913,
+  "decision_agreement_prosper": 0.7501008471157725,
+  "decision_agreement_lc": 0.8806666666666667,
+  "shap_prosper_vs_native": {
+   "jaccard": 0.5290336624028475,
+   "top1_same": 0.6641570314600699,
+   "n": 3719
+  },
+  "shap_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.8063735377168213,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "shap_prosper_concepts": {
+   "Credit score": 0.882210568777733,
+   "Recent inquiries": 0.6867688584106495,
+   "Income": 0.8900766438079871,
+   "Delinquency": 0.1952400161355385,
+   "Loan term": 0.13432835820895522,
+   "Housing status": 0.3602258975393304,
+   "Amount requested": 0.05949979830576845,
+   "Number of accounts": 0.3483259378781767,
+   "Length of credit history": 0.033481242436466316,
+   "Public records": 0.2880193626462283,
+   "Debt-to-income": 0.08208955223880597,
+   "Revolving utilization": 0.03227107704719645,
+   "Revolving balances": 0.005445744251714401,
+   "Length of employment": 0.0016135538523598225,
+   "Loan purpose": 0.0004033884630899556
+  },
+  "shap_lc_vs_pre": {
+   "jaccard": 0.6736310875599293,
+   "top1_same": 0.8747161241483724,
+   "n": 2642
+  },
+  "median_prosper_vs_native": {
+   "jaccard": 0.4860356726718651,
+   "top1_same": 0.6324280720623824,
+   "n": 3719
+  },
+  "median_prosper_flags": {
+   "phantom_any": 0.0,
+   "phantom_top1": 0.0,
+   "redefined_any": 0.5671641791044776,
+   "notice_phantom_any": 0.0,
+   "notice_phantom_top1": 0.0
+  },
+  "median_lc_vs_pre": {
+   "jaccard": 0.7113027648606755,
+   "top1_same": 0.8580620741862226,
+   "n": 2642
+  },
+  "shap_prosper_flags_unsuppressed": {
+   "phantom_any": 1.0,
+   "phantom_top1": 0.043162565550625254,
+   "redefined_any": 0.40338846308995563
+  }
+ },
+ "seconds": 16
+}
